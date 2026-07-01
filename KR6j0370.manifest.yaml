@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0370/v1
+canonical_location: https://kanripo.org/bkk/KR6j0370/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說佛母般若波羅蜜多大明觀想儀軌
+  identifiers:
+    alt_id:
+    - T20n1152
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1152.xml
+    old_id: T20n1152
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0370_000.yaml, hash: 'sha256:e03b345aa5daeebbc2c6f43a15740a613e41d5ce5e5b0be555618c83b5bcb0be'}
+  - {seq: 1, filename: KR6j0370_001.yaml, hash: 'sha256:0ba3cfa32f5546b70ebac6062d74dcae78234996666f76101b7a92f54b696105'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0370_000.markers.yaml, hash: 'sha256:931379cf7c02c46e0c4073aa6150c88fa7cc820f6c1c822cd141f1d689d112fc'}
+  - {seq: 1, role: markers, filename: assets/KR6j0370_001.markers.yaml, hash: 'sha256:6a550415904e909707a0b770aac0c1d20aac446269cd211d84de170c65c6a649'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0370_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 980
+  label: '佛說佛母般若波羅蜜多大明觀
+
+    想儀軌'
+  type: juan
+  level: 1
+hash: sha256:13e43917732032386dba3de6e9d01c95b705505b0047a1e8861378a32b4027d1

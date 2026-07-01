@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0370/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說佛母般若波羅蜜多大明觀想儀軌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1152.xml
+    old_id: T20n1152
+hash: sha256:e03b345aa5daeebbc2c6f43a15740a613e41d5ce5e5b0be555618c83b5bcb0be
