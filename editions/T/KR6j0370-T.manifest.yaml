@@ -25,7 +25,13 @@ assets:
   - {seq: 0, role: markers, filename: assets/KR6j0370_000-T.markers.yaml, hash: 'sha256:3316e9a2de1e8df85646dee077b6714b940d1867bea941b8c0ce0b462e769c1b'}
   - {seq: 1, role: markers, filename: assets/KR6j0370_001-T.markers.yaml, hash: 'sha256:c8f3d8c41b5da1841644d73454c3d72828f4a9ce58e242566ef273a8fb9c0ee3'}
 table_of_contents:
-- ref: {seq: 1, marker_id: KR6j0370_T_001-juan-start, span: [body, 0, 980]}
+- ref:
+    seq: 1
+    marker_id: KR6j0370_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 980
   label: '佛說佛母般若波羅蜜多大明觀
 
     想儀軌'
